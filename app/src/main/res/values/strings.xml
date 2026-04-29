@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">QR Scanner</string>
+    <string name="scan_qr">Scan QR Code</string>
+    <string name="open_excel">Open Excel</string>
+    <string name="saved">✅ Saved to Excel</string>
+    <string name="duplicate">⚠️ Duplicate QR – already saved</string>
+</resources>

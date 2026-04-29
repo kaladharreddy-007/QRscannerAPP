@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- App-private internal storage (fallback) -->
+    <files-path
+        name="internal_files"
+        path="." />
+
+    <!-- External Downloads folder -->
+    <external-path
+        name="external_downloads"
+        path="Download/" />
+
+    <!-- Also cover the standard public Downloads directory -->
+    <external-path
+        name="external_root"
+        path="." />
+</paths>
